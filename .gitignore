@@ -1,0 +1,8 @@
+.env
+password.txt
+state.json
+logs/
+workspace/
+__pycache__/
+*.pyc
+vendor/
